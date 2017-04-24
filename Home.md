@@ -32,6 +32,6 @@ Pour la partie contact, nous avons décidé de partir sur une librairie existant
 Pour réaliser le double CV, nous avons opté sur la notion de LocalStorage, qui permet de stocker en local, partant du principe de clé/valeur, afin de pouvoir jongler entre le profil d'un développeur ou d'un autre.
 
 ## Liens utiles pour l'application
-* Lien vers la conception de l'application : 
+* Lien vers la conception de l'application : https://github.com/valentinLEON/valentinLEON.github.io/blob/master/CONCEPTION/CERM_Conception_Orlandini_Leon.pdf
 * Lien direct vers l'application : https://valentinleon.github.io
 * Lien vers le code l'application : https://github.com/valentinLEON/valentinLEON.github.io
